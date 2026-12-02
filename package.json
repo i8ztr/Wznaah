@@ -1,0 +1,10 @@
+{
+  "name": "wiznah",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/core.js && node --check src/app.js",
+    "serve": "python3 -m http.server 8080"
+  }
+}
